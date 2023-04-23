@@ -31,4 +31,4 @@ Either of the options allows you to attach the resulting actors to any bone of y
 
 And that's the basics!
 
-For more information please refer to the **[Documentation](README.md)**
+For more information please refer to the **[Documentation](https://github.com/Kaaaron/AnimationActorSystemDocs/wiki)**
