@@ -47,7 +47,7 @@ Of course, just as with the `ActorData`, the `ConstructionData` can contain mult
 
 ## Project Settings
 The added project settings allow global control over different properties.
-A more detailed view of the [project settings here](ProjectSettings.md).
+A more detailed view of the [project settings here](https://github.com/Kaaaron/AnimationActorSystemDocs/wiki/Project-Settings).
 ![Image of the project settings](https://github.com/Kaaaron/AnimationActorSystemDocs/blob/master/ressources/projectSettings.jpg)
 
 ## Extending `UAnimNotifyState_SpawnActorBase`
