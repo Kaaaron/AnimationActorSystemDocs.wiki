@@ -5,7 +5,7 @@
 To get started, you first need to enable the plugin by going on Edit > Plugins.
 There you should find it in the "Animation"-category.
 
-![Image of Plugin Menu](ressources/PluginMenu.png)
+![Image of Plugin Menu](https://github.com/Kaaaron/AnimationActorSystemDocs/blob/master/ressources/PluginMenu.png)
 
 ### Usage
 
@@ -13,7 +13,7 @@ Once the plugin is enabled you can dive right into it. Open an Animation Sequenc
 
 Once you have chosen and opened your asset, go ahead and add a "**Timed Spawn Actor**" AnimNotifyState. This should now show up with the plugin enabled.
 
-![Image of the Animation Sequence and how to add the notify state ](ressources/AAS_GalleryImages_02.png)
+![Image of the Animation Sequence and how to add the notify state ](https://github.com/Kaaaron/AnimationActorSystemDocs/blob/master/ressources/AAS_GalleryImages_02.png)
 
 Now drag the start and end of the NotifyState to where you want the object to appear and disappear respectively.
 
@@ -27,7 +27,7 @@ There you can set as many skeletal and/or static meshes as needed to create the 
 
 Either of the options allows you to attach the resulting actors to any bone of you want to, with or without an offset.
 
-![Image of the NotifyState](ressources/AAS_GalleryImages_03.png)
+![Image of the NotifyState](https://github.com/Kaaaron/AnimationActorSystemDocs/blob/master/ressources/AAS_GalleryImages_03.png)
 
 And that's the basics!
 
