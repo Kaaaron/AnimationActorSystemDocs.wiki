@@ -1,5 +1,10 @@
-## Changes in update 1.13:
+## Changes in update 1.14:
+### With this update, the Plugin is compatible with Unreal Engine 5.2.
+* Fix unrelated notifies being able to effectively cancel each other
+* Fix ActorData/ConstructionData being used when it should have been disabled
 
+## Changes in update 1.13:
+### This is the last update compatible with Unreal Engine 4.27
 * Fix not being available to override Blueprint function to extend SpawnActorBase NotifyState
 * Add NotifySpawnActorByClass function to allow spawning from inside NotifyStates derived from AnimNotifyState_SpawnActorBase
 
