@@ -1,3 +1,9 @@
+# Compatible Engine Versions:
+UE 5.0 - 5.2: Plugin version 1.14(current)
+
+UE 4.27: Only up to plugin version  1.13.
+
+# Changelog:
 ## Changes in update 1.14:
 **With this update, the Plugin is compatible with Unreal Engine 5.2.**
 * Fix unrelated notifies being able to effectively cancel each other
